@@ -1,1 +1,32 @@
-/* You can add global styles to this file, and also import other style files */
+@use "tailwindcss";
+@import "primeicons/primeicons.css";
+
+:root {
+  --app-cream: #f4f5f7;
+  --app-sand: #e7edf5;
+  --app-slate: #1f2937;
+  --app-olive: #365949;
+  --app-coral: #ff7f50;
+  --app-gold: #f4c95d;
+  --app-blue: #45658f;
+  --app-green: #10b981;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", system-ui, sans-serif;
+  background: var(--app-cream);
+  color: var(--app-slate);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+a {
+  color: inherit;
+}
